@@ -6,7 +6,7 @@ The TAW **block (full site editing) theme**. Everything visual is plain Gutenber
 options pages as JSON in `taw-schema/`, and taw/core registers them, stores the values as post meta
 and options, and exposes them over REST.
 
-**PHP 8.2+ · WordPress 6.6+ · GPL-2.0-or-later**
+**PHP 8.2+ · WordPress 7.0+ · GPL-2.0-or-later**
 
 ## Install
 

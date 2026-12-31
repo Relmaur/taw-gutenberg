@@ -6,6 +6,10 @@ node_modules/
 package-lock.json
 composer.lock
 
+# Written by TAW Studio
+src/blocks/studio-*/
+src/studio/
+
 # Hand-formatted
 *.md
 *.html
