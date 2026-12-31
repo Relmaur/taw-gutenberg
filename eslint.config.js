@@ -11,7 +11,15 @@ import prettier from 'eslint-config-prettier';
 import globals from 'globals';
 
 export default defineConfig([
-    globalIgnores(['dist/', 'vendor/', 'coverage/', 'node_modules/']),
+    globalIgnores([
+        'dist/',
+        'vendor/',
+        'coverage/',
+        'node_modules/',
+        // Written by TAW Studio.
+        'src/blocks/studio-*/',
+        'src/studio/',
+    ]),
 
     js.configs.recommended,
     tseslint.configs.recommended,
